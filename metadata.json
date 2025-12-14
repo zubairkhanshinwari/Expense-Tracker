@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Expensify - Smart Tracker",
+  "description": "A comprehensive personal expense and income tracker with analytics, category management, and AI-powered insights. Built with React and TypeScript.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
